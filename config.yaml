@@ -1,0 +1,12 @@
+adb:
+  default_path: adb
+  timeout: 30
+api:
+  base_url: https://live-turing.cn.llm.tcljd.com/api/v1
+  key: sk-viQ7b7qj8RSD3Md1xWYraL01AkKETDlNRriNcroD199
+command_db:
+  initial_data: ultimate_adb_commands.yaml
+  path: adb_commands.db
+ui:
+  theme: fusion
+  version: '1.0'
